@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261212f">
-<script src="site.js?v=20261212f" defer></script>
+<link rel="stylesheet" href="style.css?v=20261212h">
+<script src="site.js?v=20261212h" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -21,6 +21,13 @@
 <main id="main">
 <section><div class="wrap">
 <h1>Performances</h1>
+<div class="filter" role="group" aria-label="Show performances">
+<span class="filter-lbl" aria-hidden="true">Filter</span>
+<button type="button" class="filter-btn" aria-pressed="true" aria-controls="upcoming-list" data-show="upcoming">Upcoming</button>
+<button type="button" class="filter-btn" aria-pressed="false" aria-controls="past-list" data-show="past">Past</button>
+</div>
+<div id="upcoming-list" class="perf-panel">
+<h2 class="sr-only">Upcoming performances</h2>
 <ul class="events">
 <li>
 <p class="ev-date">[Day Month Year]</p>
@@ -38,8 +45,9 @@
 <a class="pill" href="#">[Tickets]</a>
 </li>
 </ul>
-<details class="past">
-<summary>Past performances <span class="pm" aria-hidden="true">+</span></summary>
+</div>
+<div id="past-list" class="perf-panel past">
+<h2 class="sr-only">Past performances</h2>
 <ul class="past-list">
 <li>
 <p class="d">14 October 2026</p>
@@ -74,10 +82,10 @@
 <h3 class="city">London</h3>
 <p class="venue">Wigmore Hall</p>
 <p class="lbl">Programme</p>
-<ul class="prog"><li>Hough: Metropolis: A Sonatina (2026)</li><li>Bach: Italian Concerto</li><li>Mendelssohn: Variations s&eacute;rieuses, Op. 54</li><li>Scriabin: Valse, Op. 38</li><li>Prokofiev: Sonata, Op. 83</li></ul>
+<ul class="prog"><li>Hough: Metropolis: A Sonatina (2026)</li><li>Bach: Italian Concerto, BWV 971</li><li>Mendelssohn: Variations s&eacute;rieuses, Op. 54</li><li>Scriabin: Valse, Op. 38</li><li>Prokofiev: Sonata, Op. 83</li></ul>
 </li>
 </ul>
-</details>
+</div>
 </div></section>
 </main>
 <footer><div class="wrap">
