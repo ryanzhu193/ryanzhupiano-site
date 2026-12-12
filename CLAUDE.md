@@ -22,6 +22,7 @@ Warm, editorial, sophisticated: cream and tan palette, large light serif heading
 - Never invent biography, repertoire, awards, dates, or quotes. Use [bracketed placeholders] until Ryan supplies real content.
 - The booking form uses a Formspree-style endpoint, because GitHub Pages cannot process forms. Do not replace it with a form that needs a server.
 - Every page loads `style.css?v=...` and `site.js?v=...`. Whenever you change `style.css` or `site.js`, update that version label on every page (use the date plus a letter, e.g. `20261127b`) so browsers fetch the new file right away.
+- Performance listings (upcoming and past): use italics only for an orchestra and conductor line (for example, "Orchestre de Paris & Klaus Mäkelä"), when there is one. No other italic text in listings, including piece titles and presenters.
 - Proofread all copy. Keep the site accessible (readable contrast, labeled form fields, visible keyboard focus) and responsive.
 
 ## How updates go live
