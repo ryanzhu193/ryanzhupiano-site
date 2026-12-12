@@ -165,6 +165,10 @@ body.home{background:#060505}
 .home footer{background:var(--cream)}
 footer{padding:36px 0;font-size:.9rem;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .wrap{align-items:center}.foot-r{display:flex;align-items:center;gap:20px}
+.social{display:inline-flex;gap:4px;margin-left:-10px}.social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--ink);transition:background-color .25s ease,color .25s ease}.social a:hover{background:var(--ink);color:var(--cream)}.social svg{width:22px;height:22px}
+footer .social{margin:0 -6px}
+.follow{margin:28px 0 4px;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
 @media(max-width:760px){body{font-size:18px}.two,.row{grid-template-columns:1fr}.comps{columns:1}.three{grid-template-columns:1fr 1fr}.events li{grid-template-columns:1fr}.events .pill{justify-self:start}section,.band>.wrap{padding-top:40px;padding-bottom:56px}.two{gap:32px}
 /* About page on phones: full-width photo that fades at the bottom; the text slides up over it. */
 .about{padding-top:0}.about .two{display:block}
