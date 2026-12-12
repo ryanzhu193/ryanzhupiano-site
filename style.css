@@ -170,3 +170,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .about .portrait .credit{display:none}.about .photo-credit{display:block;margin-top:32px}
 .about .bio{position:relative;z-index:1;margin:-64px -24px 0;padding:64px 24px 0;background:linear-gradient(to bottom,rgba(235,227,218,0) 0,var(--cream) 48px)}.hero-full .credit{font-size:.6rem;right:12px;bottom:8px}.hero-full .photo{object-position:36% 40%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.menu-panel,.menu-bg,.menu-panel a,.menu-panel .t span,.menu-btn span,main,footer,.brand{transition:none!important}}
+.videos{display:grid;grid-template-columns:repeat(2,1fr);gap:40px 28px}
+.videos figure{margin:0}
+.video{position:relative;aspect-ratio:16/9;background:linear-gradient(160deg,#cfc1b1,#a8947f);margin-bottom:14px}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.videos h3{font-size:1.3rem;margin:0 0 4px}
+.videos small{color:var(--soft)}
+@media(max-width:760px){.videos{grid-template-columns:1fr;gap:36px}}
