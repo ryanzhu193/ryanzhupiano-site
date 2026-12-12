@@ -138,7 +138,7 @@ ul.events{list-style:none;padding:0;margin:40px 0 0;border-bottom:1px solid var(
 .past summary::-webkit-details-marker{display:none}
 .past summary .pm{font-size:1.6rem;line-height:1;transition:transform .3s ease}
 .past[open] summary .pm{transform:rotate(45deg)}
-/* Each past concert: date with a rule running to the right, city, venue, a small "Programme" label, one piece per line, then the presenter (plain) and, for concertos, the orchestra and conductor in italics. */
+/* Each past concert: date with a rule running to the right, city, venue, a small "Programme" label, one piece per line, then, for concertos only, the orchestra and conductor in italics. */
 .past ul.past-list{list-style:none;padding:0;margin:0}
 .past-list>li{padding:36px 0 8px}
 .past-list p{margin:0}
@@ -149,7 +149,6 @@ ul.events{list-style:none;padding:0;margin:40px 0 0;border-bottom:1px solid var(
 .past .lbl{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-top:18px!important}
 .past ul.prog{list-style:none;padding:0;margin:6px 0 0;font-size:.95rem;line-height:1.6}
 .past .prog .iv{color:var(--soft);letter-spacing:.2em}
-.past .who{font-size:.95rem;color:var(--soft);margin-top:4px!important}
 /* Orchestra and conductor, when there is one, is the only italic text in a listing. */
 .past .ens{font-style:italic;font-size:.95rem;margin-top:4px!important}
 @media(prefers-reduced-motion:reduce){.past summary .pm{transition:none}}
