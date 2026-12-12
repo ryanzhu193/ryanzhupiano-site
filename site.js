@@ -59,17 +59,41 @@
   });
 })();
 
-/* Performances page: the Upcoming / Past buttons show one list and hide the other. Opening the page with #past in the address shows the past list. */
+/* Performances page: the Upcoming / Past buttons show one list and hide the other, fading the old list out and the new one in (instant if the visitor's device asks for reduced motion). Opening the page with #past in the address shows the past list. */
 (function(){
   var btns=document.querySelectorAll('.filter-btn');
   if(!btns.length)return;
-  function show(which){
+  var FADE=250,timer=null,current=null;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function panel(which){
+    for(var i=0;i<btns.length;i++)if(btns[i].getAttribute('data-show')===which)return document.getElementById(btns[i].getAttribute('aria-controls'));
+  }
+  function setButtons(which){
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-show')===which?'true':'false')});
+  }
+  function swap(which){
     btns.forEach(function(b){
-      var on=b.getAttribute('data-show')===which;
-      b.setAttribute('aria-pressed',on?'true':'false');
-      document.getElementById(b.getAttribute('aria-controls')).hidden=!on;
+      var p=document.getElementById(b.getAttribute('aria-controls'));
+      p.hidden=b.getAttribute('data-show')!==which;
+      p.classList.remove('is-faded');
     });
   }
-  btns.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-show'))})});
-  show(location.hash==='#past'?'past':'upcoming');
+  function show(which,animate){
+    if(which===current)return;
+    var old=current?panel(current):null;
+    current=which;
+    setButtons(which);
+    clearTimeout(timer);
+    if(!animate||reduce||!old){swap(which);return}
+    old.classList.add('is-faded');
+    timer=setTimeout(function(){
+      var next=panel(which);
+      swap(which);
+      next.classList.add('is-faded');
+      void next.offsetWidth;
+      next.classList.remove('is-faded');
+    },FADE);
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-show'),true)})});
+  show(location.hash==='#past'?'past':'upcoming',false);
 })();
