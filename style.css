@@ -138,12 +138,19 @@ ul.events{list-style:none;padding:0;margin:40px 0 0;border-bottom:1px solid var(
 .past summary::-webkit-details-marker{display:none}
 .past summary .pm{font-size:1.6rem;line-height:1;transition:transform .3s ease}
 .past[open] summary .pm{transform:rotate(45deg)}
-.past h3{font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin:28px 0 4px}
-.past ul{list-style:none;padding:0;margin:0}
-.past li{display:grid;grid-template-columns:140px 1fr;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem;line-height:1.5}
-.past li p{margin:0}
-.past .d{color:var(--soft);font-size:.85rem}
-@media(max-width:760px){.past li{grid-template-columns:1fr}}
+/* Each past concert: date with a rule running to the right, city, venue, a small "Programme" label, one piece per line, then, for concertos only, the orchestra and conductor in italics. */
+.past ul.past-list{list-style:none;padding:0;margin:0}
+.past-list>li{padding:36px 0 8px}
+.past-list p{margin:0}
+.past .d{display:flex;align-items:center;gap:20px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.past .d::after{content:"";flex:1;border-top:1px solid var(--line)}
+.past .city{font-size:1.5rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;line-height:1.1;margin:14px 0 2px}
+.past .venue{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:600;line-height:1.3}
+.past .lbl{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-top:18px!important}
+.past ul.prog{list-style:none;padding:0;margin:6px 0 0;font-size:.95rem;line-height:1.6}
+.past .prog .iv{color:var(--soft);letter-spacing:.2em}
+/* Orchestra and conductor, when there is one, is the only italic text in a listing. */
+.past .ens{font-style:italic;font-size:.95rem;margin-top:4px!important}
 @media(prefers-reduced-motion:reduce){.past summary .pm{transition:none}}
 footer{padding:36px 0;font-size:.9rem;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
