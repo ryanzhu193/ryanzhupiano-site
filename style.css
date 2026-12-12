@@ -178,7 +178,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .videos small{color:var(--soft)}
 @media(max-width:760px){.videos{grid-template-columns:1fr;gap:36px}}
 /* Media Kit photos: a grid of thumbnails; tapping one opens it large in the viewer below (site.js). */
-.gallery{list-style:none;padding:0;margin:0 0 48px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gallery{list-style:none;padding:0;margin:0 0 56px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .gallery a{display:block}
 .gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;transition:opacity .3s ease}
 .gallery a:hover img{opacity:.85}
@@ -204,3 +204,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .lightbox :focus-visible{outline-color:var(--cream)}
 @media(max-width:760px){.lb-stage{padding:60px 12px 8px}.lb-prev,.lb-next{top:auto;bottom:16px}.lb-bar{padding-bottom:20px;gap:16px}.lb-bar{padding-left:64px;padding-right:64px}}
 @media(prefers-reduced-motion:reduce){.lightbox[open]{animation:none}.lb-stage img{transition:none}}
+/* Media Kit downloads: two columns on wider screens, one on phones. */
+.kit-cols{columns:2;column-gap:56px}
+.kit-cols .kit-group{break-inside:avoid;-webkit-column-break-inside:avoid;display:inline-block;width:100%}
+@media(max-width:760px){.kit-cols{columns:1}}
