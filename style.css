@@ -140,21 +140,25 @@ ul.events{list-style:none;padding:0;margin:40px 0 0;border-bottom:1px solid var(
 .filter-btn:hover{border-color:var(--ink)}
 .filter-btn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
 .perf-panel[hidden]{display:none}
-.past{margin-top:12px}
-/* Each past concert: date with a rule running to the right, city, venue, a small "Programme" label, one piece per line, then, for concertos only, the orchestra and conductor in italics. */
-.past ul.past-list{list-style:none;padding:0;margin:0}
-.past-list>li{padding:36px 0 8px}
-.past-list p{margin:0}
-.past .d{max-width:none;display:flex;align-items:center;gap:20px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
-.past .d::after{content:"";flex:1;border-top:1px solid var(--line)}
-.past .city{font-size:1.5rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;line-height:1.1;margin:14px 0 2px}
-.past .venue{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:600;line-height:1.3}
-.past .lbl{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-top:18px!important}
-.past ul.prog{list-style:none;padding:0;margin:6px 0 0;font-size:.95rem;line-height:1.6}
-.past .prog .iv{color:var(--soft);letter-spacing:.2em}
+.perf-panel{margin-top:12px}
+/* Each concert (upcoming and past): date with a rule running to the right, city, venue, a small "Programme" label, one piece per line, then, for concertos only, the orchestra and conductor in italics. */
+.perf-panel ul.perf-list{list-style:none;padding:0;margin:0}
+.perf-list>li{padding:36px 0 8px}
+.perf-list p{margin:0}
+.perf-panel .d{max-width:none;display:flex;align-items:center;gap:20px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.perf-panel .d::after{content:"";flex:1;border-top:1px solid var(--line)}
+.perf-panel .city{font-size:1.5rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;line-height:1.1;margin:14px 0 2px}
+.perf-panel .venue{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:600;line-height:1.3}
+.perf-panel .lbl{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-top:18px!important}
+.perf-panel ul.prog{list-style:none;padding:0;margin:6px 0 0;font-size:.95rem;line-height:1.6}
+.perf-panel .prog .iv{color:var(--soft);letter-spacing:.2em}
 /* Orchestra and conductor, when there is one, is the only italic text in a listing. */
-.past .ens{font-style:italic;font-size:.95rem;margin-top:4px!important}
-@media(prefers-reduced-motion:reduce){.filter-btn{transition:none}}
+.perf-panel .ens{font-style:italic;font-size:.95rem;margin-top:4px!important}
+/* Tickets button on upcoming concerts: a dark pill with a small ticket icon. */
+.tix{display:inline-flex;align-items:center;gap:10px;margin-top:20px;background:var(--ink);color:var(--cream);border:1px solid var(--ink);border-radius:999px;padding:9px 22px 9px 18px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:background-color .25s ease,color .25s ease}
+.tix svg{width:22px;height:22px;flex:none}
+.tix:hover{background:transparent;color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.filter-btn,.tix{transition:none}}
 footer{padding:36px 0;font-size:.9rem;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){body{font-size:18px}.two,.row{grid-template-columns:1fr}.comps{columns:1}.three{grid-template-columns:1fr 1fr}.events li{grid-template-columns:1fr}.events .pill{justify-self:start}section,.band>.wrap{padding-top:40px;padding-bottom:56px}.two{gap:32px}
