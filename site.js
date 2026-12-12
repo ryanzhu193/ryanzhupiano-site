@@ -58,3 +58,18 @@
     }
   });
 })();
+
+/* Performances page: the Upcoming / Past buttons show one list and hide the other. Opening the page with #past in the address shows the past list. */
+(function(){
+  var btns=document.querySelectorAll('.filter-btn');
+  if(!btns.length)return;
+  function show(which){
+    btns.forEach(function(b){
+      var on=b.getAttribute('data-show')===which;
+      b.setAttribute('aria-pressed',on?'true':'false');
+      document.getElementById(b.getAttribute('aria-controls')).hidden=!on;
+    });
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-show'))})});
+  show(location.hash==='#past'?'past':'upcoming');
+})();
