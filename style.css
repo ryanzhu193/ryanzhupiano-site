@@ -160,6 +160,8 @@ ul.events{list-style:none;padding:0;margin:40px 0 0;border-bottom:1px solid var(
 .tix svg{width:22px;height:22px;flex:none}
 .tix:hover{background:transparent;color:var(--ink)}
 @media(prefers-reduced-motion:reduce){.filter-btn,.tix,.perf-panel{transition:none}}
+body.home{background:#060505}
+.home footer{background:var(--cream)}
 footer{padding:36px 0;font-size:.9rem;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){body{font-size:18px}.two,.row{grid-template-columns:1fr}.comps{columns:1}.three{grid-template-columns:1fr 1fr}.events li{grid-template-columns:1fr}.events .pill{justify-self:start}section,.band>.wrap{padding-top:40px;padding-bottom:56px}.two{gap:32px}
