@@ -181,11 +181,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .videos small{color:var(--soft)}
 @media(max-width:760px){.videos{grid-template-columns:1fr;gap:36px}}
 /* Media Kit photos: a grid of thumbnails; tapping one opens it large in the viewer below (site.js). */
-.gallery{list-style:none;padding:0;margin:0 0 56px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gallery{list-style:none;padding:0;margin:0 0 56px;display:grid;grid-template-columns:repeat(8,1fr);gap:10px}
 .gallery a{display:block}
 .gallery img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;transition:opacity .3s ease}
 .gallery a:hover img{opacity:.85}
-@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.gallery{grid-template-columns:repeat(4,1fr);gap:8px}}
 /* The photo viewer: the photo large in the middle, the page dimmed behind it. */
 .lightbox{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:var(--cream);overflow:hidden}
 .lightbox::backdrop{background:rgba(26,20,17,.88)}
