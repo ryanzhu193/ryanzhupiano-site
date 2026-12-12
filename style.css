@@ -132,6 +132,19 @@ ul.events{list-style:none;padding:0;margin:40px 0 0;border-bottom:1px solid var(
 .ev-info .note{margin-top:6px}
 .pill{display:inline-block;border:1px solid var(--ink);border-radius:999px;padding:8px 22px;font-size:.85rem;text-decoration:none;white-space:nowrap}
 .pill:hover{background:var(--ink);color:var(--cream)}
+/* Past performances: a single dropdown (a <details> element) under the upcoming concerts, closed until tapped. */
+.past{margin-top:72px}
+.past summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);font-family:"Cormorant Garamond",serif;font-size:1.6rem;line-height:1.2}
+.past summary::-webkit-details-marker{display:none}
+.past summary .pm{font-size:1.6rem;line-height:1;transition:transform .3s ease}
+.past[open] summary .pm{transform:rotate(45deg)}
+.past h3{font-family:"Newsreader",Georgia,serif;font-weight:400;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin:28px 0 4px}
+.past ul{list-style:none;padding:0;margin:0}
+.past li{display:grid;grid-template-columns:140px 1fr;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem;line-height:1.5}
+.past li p{margin:0}
+.past .d{color:var(--soft);font-size:.85rem}
+@media(max-width:760px){.past li{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.past summary .pm{transition:none}}
 footer{padding:36px 0;font-size:.9rem;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:760px){body{font-size:18px}.two,.row{grid-template-columns:1fr}.comps{columns:1}.three{grid-template-columns:1fr 1fr}.events li{grid-template-columns:1fr}.events .pill{justify-self:start}section,.band>.wrap{padding-top:40px;padding-bottom:56px}.two{gap:32px}
