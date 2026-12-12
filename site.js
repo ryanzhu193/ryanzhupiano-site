@@ -30,7 +30,8 @@
   function place(){
     var b=btn.getBoundingClientRect(),x=b.left+b.width/2,y=b.top+b.height/2,
         w=window.innerWidth,h=window.innerHeight,
-        r=Math.hypot(Math.max(x,w-x),Math.max(y,h-y));
+        // 1.3 times the distance to the far corner: the extra outer band is where the colour fades away softly.
+        r=Math.hypot(Math.max(x,w-x),Math.max(y,h-y))*1.3;
     panel.style.setProperty('--mx',x+'px');
     panel.style.setProperty('--my',y+'px');
     panel.style.setProperty('--md',Math.ceil(r*2+4)+'px');
